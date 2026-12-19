@@ -17,12 +17,12 @@ export const GAMES: GameMeta[] = [
     color: '#ff8c42',
   },
   {
-    id: 'impostor',
-    title: 'Impostor',
-    icon: '🕵️',
-    description: 'Descubre quién miente',
-    available: false,
-    color: '#5b2e9d',
+    id: 'mas-probable',
+    title: 'Quién es más probable',
+    icon: '🎯',
+    description: 'Vota quién es más probable que…',
+    available: true,
+    color: '#3fb950',
   },
   {
     id: 'charadas',
@@ -34,10 +34,10 @@ export const GAMES: GameMeta[] = [
   },
   {
     id: 'stop',
-    title: 'Stop',
+    title: 'STOP',
     icon: '🔤',
-    description: 'El clásico de palabras',
-    available: false,
-    color: '#3fb950',
+    description: 'Palabras por letra, el clásico',
+    available: true,
+    color: '#5b8cff',
   },
 ];

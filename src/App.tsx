@@ -1,10 +1,12 @@
 import { useState } from 'react';
-import CharadasGame from './components/CharadasGame';
-import { GAMES } from './games/registry';
-import { Player } from './types';
 import MainMenu from './components/MainMenu';
 import PlayerSetup from './components/PlayerSetup';
 import QuePreferisGame from './components/QuePreferisGame';
+import CharadasGame from './components/CharadasGame';
+import MasProbableGame from './components/MasProbableGame';
+import StopGame from './components/StopGame';
+import { GAMES } from './games/registry';
+import { Player } from './types';
 
 type Screen =
   | { name: 'menu' }
@@ -48,6 +50,22 @@ export default function App() {
     case 'charadas':
       return (
         <CharadasGame
+          players={screen.players}
+          onExit={exit}
+          onBackToSetup={backToSetup}
+        />
+      );
+    case 'mas-probable':
+      return (
+        <MasProbableGame
+          players={screen.players}
+          onExit={exit}
+          onBackToSetup={backToSetup}
+        />
+      );
+    case 'stop':
+      return (
+        <StopGame
           players={screen.players}
           onExit={exit}
           onBackToSetup={backToSetup}
